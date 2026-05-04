@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Maps & Geolocation",
+    "slug": "maps-geolocation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.umn.mapsgeolocation",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "App ini membutuhkan akses lokasi untuk menampilkan posisi kamu di peta."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.umn.mapsgeolocation",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "App ini membutuhkan akses lokasi untuk menampilkan posisi kamu di peta."
+        }
+      ]
+    ],
+    "sdkVersion": "54.0.0"
+  }
+}
